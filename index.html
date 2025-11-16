@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HumToMIDI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>HumToMIDI</h1>
+    <p>Hum it. Play it. Produce it.</p>
+
+    <div id="controls">
+        <button id="startButton">Start</button>
+        <button id="stopButton" disabled>Stop</button>
+    </div>
+
+    <div id="pitch-display">
+        <h2>Pitch</h2>
+        <p id="note">--</p>
+        <div id="confidence-container">
+            <div id="confidence-bar"></div>
+        </div>
+        <div id="note-indicator"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/pitch-detection@1.0.1"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js"></script>
+
+    <script src="app.js" type="module"></script>
+</body>
+</html>

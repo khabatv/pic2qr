@@ -1,0 +1,55 @@
+body {
+    font-family: sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#controls button {
+    background-color: #1DB954;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 0 10px;
+}
+
+#controls button:disabled {
+    background-color: #535353;
+    cursor: not-allowed;
+}
+
+#pitch-display {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#confidence-container {
+    width: 200px;
+    height: 20px;
+    background-color: #535353;
+    border-radius: 5px;
+    margin: 10px auto;
+}
+
+#confidence-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #1DB954;
+    border-radius: 5px;
+}
+
+#note-indicator {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #535353;
+    margin: 10px auto;
+}
